@@ -178,7 +178,7 @@ LAB
 * 3D printing lab visit  
 
 WEEKLY ASSIGNMENT  
-* Fusion 360 tutorials and keychain
+* Fusion 360 tutorials
 * Develop midterm project concept  
 
 **WEEK 6: F 03/03**  
