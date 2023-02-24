@@ -13,7 +13,7 @@ Modality: Fully In-Person
 Professor: Josh Corn  
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2023](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2023)  
 Slack: [https://mtec2250-sp23-f.slack.com/](https://mtec2250-sp23-f.slack.com/)  
-Email: [JCorn@citytech.cuny.edu](mailto:JCorn@citytech.cuny.edu)  
+Email: [joshua.corn65@citytech.cuny.edu](mailto:joshua.corn65@citytech.cuny.edu)  
 Office hours: Fridays 2-3PM + by appointment 
 Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-mtec](https://calendly.com/jcorn-mtec)
 
@@ -169,30 +169,33 @@ WEEKLY ASSIGNMENT
 
 **WEEK 5: F 02/24**  
 TOPIC  
+* 3D printing techniques  
+* 3D design in Fusion 360  
+* Midterm project introduction  
+
+LAB
+* Fusion 360 demonstration
+* 3D printing lab visit  
+
+WEEKLY ASSIGNMENT  
+* Fusion 360 tutorials and keychain
+* Develop midterm project concept  
+
+**WEEK 6: F 03/03**  
+TOPIC  
 * CNC fabrication techniques  
 * Fusion 360 for CNC design  
 * Tolerances  
 * Midterm project introduction  
 
 LAB
-* Fusion 360 demonstration
-
-WEEKLY ASSIGNMENT  
-* Fusion 360 tutorials
-* Develop midterm project concept  
-
-**WEEK 6: F 03/03**  
-TOPIC  
-* 3D printing techniques  
-* 3D design in Fusion 360  
-
-LAB
-* 3D printing lab visit  
 * Fusion 360 lab
-* Midterm work  
+* CNC Demonstration
 
 WEEKLY ASSIGNMENT  
 * 3D design assignment  
+* Midterm work  
+
 
 **WEEK 7: F 03/10**  
 TOPIC  
