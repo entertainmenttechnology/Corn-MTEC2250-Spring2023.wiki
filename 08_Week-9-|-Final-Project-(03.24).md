@@ -11,7 +11,8 @@ Design something that demonstrates what you learned this semester. Ensure that y
 
 ## **Final Project Schedule:**
 * 03/31 - Final Project Proposal Due
-* 04/14 - Chipboard Prototype Due
+* 04/14 - Updated Project Proposal Due
+* 04/21 - Chipboard Prototype Due
 * 04/28 - Progress Check-in 
 * 05/05 - Working Session
 * 05/19 - Final Presentations
